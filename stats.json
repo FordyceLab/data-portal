@@ -1,0 +1,305 @@
+{
+  "updated": "2026-09-14",
+  "total": 4218069,
+  "total_label": "4.2M+",
+  "rows_in_master_csv": 23765,
+  "studies": 13,
+  "protein_systems": 17,
+  "technologies": 6,
+  "by_type": [
+    {
+      "plain": "Kd",
+      "label": "Dissociation constant (<i>K</i><sub>d</sub>)",
+      "count": 2103202,
+      "color": "#2563eb"
+    },
+    {
+      "plain": "DDG",
+      "label": "Relative binding energy (&Delta;&Delta;<i>G</i>)",
+      "count": 2101756,
+      "color": "#7c3aed"
+    },
+    {
+      "plain": "kcat/KM",
+      "label": "Catalytic efficiency (<i>k</i><sub>cat</sub>/<i>K</i><sub>M</sub>)",
+      "count": 3870,
+      "color": "#059669"
+    },
+    {
+      "plain": "Ki",
+      "label": "Inhibition constant (<i>K</i><sub>i</sub>)",
+      "count": 3059,
+      "color": "#dc2626"
+    },
+    {
+      "plain": "IC50",
+      "label": "Half-maximal inhibition (IC<sub>50</sub>)",
+      "count": 1956,
+      "color": "#f59e0b"
+    },
+    {
+      "plain": "kcat",
+      "label": "Turnover number (<i>k</i><sub>cat</sub>)",
+      "count": 1059,
+      "color": "#0891b2"
+    },
+    {
+      "plain": "KM",
+      "label": "Michaelis constant (<i>K</i><sub>M</sub>)",
+      "count": 1059,
+      "color": "#ca8a04"
+    },
+    {
+      "plain": "fraction_active",
+      "label": "Fraction active",
+      "count": 1202,
+      "color": "#64748b"
+    },
+    {
+      "plain": "koff/kon",
+      "label": "Kinetic rates (<i>k</i><sub>off</sub>, <i>k</i><sub>on</sub>)",
+      "count": 411,
+      "color": "#ea580c"
+    },
+    {
+      "plain": "EC50",
+      "label": "Half-maximal effect (EC<sub>50</sub>)",
+      "count": 189,
+      "color": "#10b981"
+    },
+    {
+      "plain": "fraction_native",
+      "label": "Fraction native",
+      "count": 188,
+      "color": "#8b5cf6"
+    },
+    {
+      "plain": "DG_native",
+      "label": "Folding stability (&Delta;<i>G</i><sub>native</sub>)",
+      "count": 88,
+      "color": "#a16207"
+    },
+    {
+      "plain": "k_unfold",
+      "label": "Unfolding rate (<i>k</i><sub>unfold</sub>)",
+      "count": 30,
+      "color": "#be185d"
+    }
+  ],
+  "by_technology": [
+    {
+      "name": "HT-MEK",
+      "desc": "High-Throughput Microfluidic Enzyme Kinetics &mdash; thousands of Michaelis-Menten curves in parallel on a single chip",
+      "count": 12670,
+      "proteins": 2,
+      "papers": 4,
+      "types": "<i>k</i><sub>cat</sub>, <i>K</i><sub>M</sub>, <i>k</i><sub>cat</sub>/<i>K</i><sub>M</sub>, <i>K</i><sub>i</sub>, fraction active, EC<sub>50</sub>, &Delta;<i>G</i><sub>native</sub>, fraction native, IC<sub>50</sub>"
+    },
+    {
+      "name": "STAMMP / STAMMPPING",
+      "desc": "Simultaneous Transcription factor Affinity Measurements via Microfluidic Protein arrays &mdash; high-throughput TF-DNA binding",
+      "count": 9702,
+      "proteins": 10,
+      "papers": 4,
+      "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, <i>k</i><sub>off</sub>"
+    },
+    {
+      "name": "MRBLE-pep",
+      "desc": "Microspheres with Ratiometric Barcode Lanthanide Encoding + peptides &mdash; multiplexed protein-peptide binding",
+      "count": 707,
+      "proteins": 3,
+      "papers": 3,
+      "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>"
+    },
+    {
+      "name": "BET-seq",
+      "desc": "Binding Energy Topography by sequencing &mdash; comprehensive TF-DNA binding energy landscapes for all flanking sequences",
+      "count": 4194306,
+      "proteins": 2,
+      "papers": 1,
+      "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>"
+    },
+    {
+      "name": "SPARKfold",
+      "desc": "Simultaneous Protein Analysis via Rate of unfolding and Kinetics &mdash; on-chip native proteolysis for 1000+ variants",
+      "count": 30,
+      "proteins": 1,
+      "papers": 1,
+      "types": "<i>k</i><sub>unfold</sub>"
+    },
+    {
+      "name": "MITOMI",
+      "desc": "Mechanically Induced Trapping Of Molecular Interactions &mdash; microfluidic TF-DNA binding affinities",
+      "count": 654,
+      "proteins": 3,
+      "papers": 2,
+      "types": "<i>K</i><sub>d</sub>, <i>k</i><sub>off</sub>, <i>k</i><sub>on</sub>, &Delta;&Delta;<i>G</i>"
+    }
+  ],
+  "papers": [
+    {
+      "p": "Lee2026_bioRxiv_SHP2",
+      "year": 2026,
+      "title": "Lee et al.",
+      "journal": "bioRxiv",
+      "badge": "3,335 kinetics/stability/IC<sub>50</sub>",
+      "desc": "HT-MEK biochemical phenotyping of 190 clinical SHP2 variants; 3 allosteric inhibitors",
+      "count": 3335
+    },
+    {
+      "p": "Atsavapranee2025_bioRxiv",
+      "year": 2025,
+      "title": "Atsavapranee et al.",
+      "journal": "bioRxiv",
+      "badge": "30 <i>k</i><sub>unfold</sub>",
+      "desc": "SPARKfold: DHFR unfolding rate constants for 30 variants",
+      "count": 30
+    },
+    {
+      "p": "Lee2025_AnalChem",
+      "year": 2025,
+      "title": "Lee et al.",
+      "journal": "Analytical Chemistry",
+      "badge": "123 kinetics",
+      "desc": "DA-MEK: PafA enzyme kinetics across platforms",
+      "count": 123
+    },
+    {
+      "p": "DelRosso2024_bioRxiv",
+      "year": 2024,
+      "title": "DelRosso &amp; Suzuki et al.",
+      "journal": "bioRxiv",
+      "badge": "1,685 <i>K</i><sub>d</sub>",
+      "desc": "Transcriptional effector domain binding via STAMMPPING",
+      "count": 1662
+    },
+    {
+      "p": "Hastings2024_bioRxiv",
+      "year": 2024,
+      "title": "Hastings et al.",
+      "journal": "bioRxiv",
+      "badge": "3,480 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>",
+      "desc": "MAX-DNA binding: <i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, and <i>k</i><sub>off</sub> for 1,700+ variants",
+      "count": 3480
+    },
+    {
+      "p": "Hein2023_MolSysBio",
+      "year": 2023,
+      "title": "Hein et al.",
+      "journal": "Molecular Systems Biology",
+      "badge": "160 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>",
+      "desc": "PP1-RVxF peptide binding via MRBLE-pep",
+      "count": 160
+    },
+    {
+      "p": "Horton2023_Science",
+      "year": 2023,
+      "title": "Horton et al.",
+      "journal": "Science",
+      "badge": "1,374 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/kinetics",
+      "desc": "Pho4-DNA binding affinity and kinetics landscape",
+      "count": 1374
+    },
+    {
+      "p": "Markin2023_PNAS",
+      "year": 2023,
+      "title": "Markin et al.",
+      "journal": "PNAS",
+      "badge": "2,057 <i>K</i><sub>i</sub>",
+      "desc": "PafA inhibition constants (vanadate &amp; tungstate)",
+      "count": 2057
+    },
+    {
+      "p": "Aditham2021_CellSystems",
+      "year": 2021,
+      "title": "Aditham et al.",
+      "journal": "Cell Systems",
+      "badge": "3,712 <i>K</i><sub>d</sub>",
+      "desc": "Pho4-DNA binding across thousands of sequences",
+      "count": 3712
+    },
+    {
+      "p": "Hein2021_ACSMeasSci",
+      "year": 2021,
+      "title": "Hein et al.",
+      "journal": "ACS Meas. Sci. Au",
+      "badge": "92 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>",
+      "desc": "Cdc42-CRIB peptide binding via MRBLE-pep",
+      "count": 92
+    },
+    {
+      "p": "Markin2021_Science",
+      "year": 2021,
+      "title": "Markin*, Mokhtari* et al.",
+      "journal": "Science",
+      "badge": "10,013 kinetics",
+      "desc": "Complete PafA enzyme kinetics for 1,000+ mutants",
+      "count": 7155
+    },
+    {
+      "p": "Nguyen2019_eLife",
+      "year": 2019,
+      "title": "Nguyen et al.",
+      "journal": "eLife",
+      "badge": "455 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>",
+      "desc": "Calcineurin-PxIxIT peptide binding energy landscapes",
+      "count": 455
+    },
+    {
+      "p": "Le2018_PNAS",
+      "year": 2018,
+      "title": "Le et al.",
+      "journal": "PNAS",
+      "badge": "4.2M <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>",
+      "desc": "Comprehensive BET-seq TF-DNA binding energy landscapes",
+      "count": 4194434
+    }
+  ],
+  "extras": {
+    "study": "Le2018_PNAS",
+    "technology": "BET-seq",
+    "rows_per_type": {
+      "Kd": 2097152,
+      "DDG": 2097152
+    },
+    "proteins": [
+      "Cbf1",
+      "Pho4"
+    ],
+    "note": "2 x 2,097,152 flanking sequences in Le2018_BETseq_part1/2 csv.gz"
+  },
+  "study_keys": [
+    "Aditham2021_CellSystems",
+    "Atsavapranee2025_bioRxiv",
+    "DelRosso2024_bioRxiv",
+    "Hastings2024_bioRxiv",
+    "Hein2021_ACSMeasSci",
+    "Hein2023_MolSysBio",
+    "Horton2023_Science",
+    "Le2018_PNAS",
+    "Lee2025_AnalChem",
+    "Lee2026_bioRxiv_SHP2",
+    "Markin2021_Science",
+    "Markin2023_PNAS",
+    "Nguyen2019_eLife"
+  ],
+  "protein_names": [
+    "B56alpha (PP2A)",
+    "BRD7",
+    "Calcineurin (CNA1/CNB)",
+    "Cbf1",
+    "MAX",
+    "P300",
+    "P300 KIX",
+    "P300 NCBD",
+    "P300 TAZ1",
+    "P300 TAZ2",
+    "PCAF TAF6L",
+    "PP1 (PP1gamma)",
+    "PafA",
+    "Pho4",
+    "SHP2 (PTPN11)",
+    "TFIID TAF12",
+    "ecDHFR"
+  ]
+}
