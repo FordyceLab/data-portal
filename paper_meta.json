@@ -1,15 +1,101 @@
 {
- "Lee2026_bioRxiv_SHP2": {"title": "Lee et al.", "year": 2026, "journal": "bioRxiv", "badge": "3,335 kinetics/stability/IC<sub>50</sub>", "desc": "HT-MEK biochemical phenotyping of 190 clinical SHP2 variants; 3 allosteric inhibitors"},
- "Atsavapranee2025_bioRxiv": {"title": "Atsavapranee et al.", "year": 2025, "journal": "bioRxiv", "badge": "30 <i>k</i><sub>unfold</sub>", "desc": "SPARKfold: DHFR unfolding rate constants for 30 variants"},
- "Lee2025_AnalChem": {"title": "Lee et al.", "year": 2025, "journal": "Analytical Chemistry", "badge": "123 kinetics", "desc": "DA-MEK: PafA enzyme kinetics across platforms"},
- "Hastings2024_bioRxiv": {"title": "Hastings et al.", "year": 2024, "journal": "bioRxiv", "badge": "3,480 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>", "desc": "MAX-DNA binding: <i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, and <i>k</i><sub>off</sub> for 1,700+ variants"},
- "DelRosso2024_bioRxiv": {"title": "DelRosso &amp; Suzuki et al.", "year": 2024, "journal": "bioRxiv", "badge": "1,685 <i>K</i><sub>d</sub>", "desc": "Transcriptional effector domain binding via STAMMPPING"},
- "Markin2023_PNAS": {"title": "Markin et al.", "year": 2023, "journal": "PNAS", "badge": "2,057 <i>K</i><sub>i</sub>", "desc": "PafA inhibition constants (vanadate &amp; tungstate)"},
- "Horton2023_Science": {"title": "Horton et al.", "year": 2023, "journal": "Science", "badge": "1,374 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/kinetics", "desc": "Pho4-DNA binding affinity and kinetics landscape"},
- "Hein2023_MolSysBio": {"title": "Hein et al.", "year": 2023, "journal": "Molecular Systems Biology", "badge": "160 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>", "desc": "PP1-RVxF peptide binding via MRBLE-pep"},
- "Markin2021_Science": {"title": "Markin*, Mokhtari* et al.", "year": 2021, "journal": "Science", "badge": "10,013 kinetics", "desc": "Complete PafA enzyme kinetics for 1,000+ mutants"},
- "Aditham2021_CellSystems": {"title": "Aditham et al.", "year": 2021, "journal": "Cell Systems", "badge": "3,712 <i>K</i><sub>d</sub>", "desc": "Pho4-DNA binding across thousands of sequences"},
- "Hein2021_ACSMeasSci": {"title": "Hein et al.", "year": 2021, "journal": "ACS Meas. Sci. Au", "badge": "92 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>", "desc": "Cdc42-CRIB peptide binding via MRBLE-pep"},
- "Nguyen2019_eLife": {"title": "Nguyen et al.", "year": 2019, "journal": "eLife", "badge": "455 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>", "desc": "Calcineurin-PxIxIT peptide binding energy landscapes"},
- "Le2018_PNAS": {"title": "Le et al.", "year": 2018, "journal": "PNAS", "badge": "4.2M <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>", "desc": "Comprehensive BET-seq TF-DNA binding energy landscapes"}
+  "Lee2026_bioRxiv_SHP2": {
+    "title": "Lee et al.",
+    "year": 2026,
+    "journal": "bioRxiv",
+    "badge": "3,335 kinetics/stability/IC<sub>50</sub>",
+    "desc": "HT-MEK biochemical phenotyping of 190 clinical SHP2 variants; 3 allosteric inhibitors"
+  },
+  "Atsavapranee2025_bioRxiv": {
+    "title": "Atsavapranee et al.",
+    "year": 2025,
+    "journal": "bioRxiv",
+    "badge": "30 <i>k</i><sub>unfold</sub>",
+    "desc": "SPARKfold: DHFR unfolding rate constants for 30 variants"
+  },
+  "Lee2025_AnalChem": {
+    "title": "Lee et al.",
+    "year": 2025,
+    "journal": "Analytical Chemistry",
+    "badge": "123 kinetics",
+    "desc": "DA-MEK: PafA enzyme kinetics across platforms"
+  },
+  "Hastings2024_bioRxiv": {
+    "title": "Hastings et al.",
+    "year": 2024,
+    "journal": "bioRxiv",
+    "badge": "3,480 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>",
+    "desc": "MAX-DNA binding: <i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, and <i>k</i><sub>off</sub> for 1,700+ variants"
+  },
+  "DelRosso2024_bioRxiv": {
+    "title": "DelRosso &amp; Suzuki et al.",
+    "year": 2024,
+    "journal": "bioRxiv",
+    "badge": "1,685 <i>K</i><sub>d</sub>",
+    "desc": "Transcriptional effector domain binding via STAMMPPING"
+  },
+  "Markin2023_PNAS": {
+    "title": "Markin et al.",
+    "year": 2023,
+    "journal": "PNAS",
+    "badge": "2,057 <i>K</i><sub>i</sub>",
+    "desc": "PafA inhibition constants (vanadate &amp; tungstate)"
+  },
+  "Horton2023_Science": {
+    "title": "Horton et al.",
+    "year": 2023,
+    "journal": "Science",
+    "badge": "1,374 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/kinetics",
+    "desc": "Pho4-DNA binding affinity and kinetics landscape"
+  },
+  "Hein2023_MolSysBio": {
+    "title": "Hein et al.",
+    "year": 2023,
+    "journal": "Molecular Systems Biology",
+    "badge": "160 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>",
+    "desc": "PP1-RVxF peptide binding via MRBLE-pep"
+  },
+  "Markin2021_Science": {
+    "title": "Markin*, Mokhtari* et al.",
+    "year": 2021,
+    "journal": "Science",
+    "badge": "10,013 kinetics",
+    "desc": "Complete PafA enzyme kinetics for 1,000+ mutants"
+  },
+  "Aditham2021_CellSystems": {
+    "title": "Aditham et al.",
+    "year": 2021,
+    "journal": "Cell Systems",
+    "badge": "3,712 <i>K</i><sub>d</sub>",
+    "desc": "Pho4-DNA binding across thousands of sequences"
+  },
+  "Hein2021_ACSMeasSci": {
+    "title": "Hein et al.",
+    "year": 2021,
+    "journal": "ACS Meas. Sci. Au",
+    "badge": "92 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>",
+    "desc": "Cdc42-CRIB peptide binding via MRBLE-pep"
+  },
+  "Nguyen2019_eLife": {
+    "title": "Nguyen et al.",
+    "year": 2019,
+    "journal": "eLife",
+    "badge": "455 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>",
+    "desc": "Calcineurin-PxIxIT peptide binding energy landscapes"
+  },
+  "Le2018_PNAS": {
+    "title": "Le et al.",
+    "year": 2018,
+    "journal": "PNAS",
+    "badge": "4.2M <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>",
+    "desc": "Comprehensive BET-seq TF-DNA binding energy landscapes"
+  },
+  "DeJong2026_bioRxiv": {
+    "title": "DeJong et al.",
+    "year": 2026,
+    "journal": "bioRxiv",
+    "badge": "834 rupture force/time, ΔG & binding measurements",
+    "desc": "Single-molecule rupture force, rupture time, bond lifetime, Bell-model and hybridization free energies for sequence-multiplexed DNA duplex libraries, plus EcoRI binding occupancy and stabilization free energies for mismatched EcoRI sites, from microfluidic force spectroscopy",
+    "doi": "10.17605/osf.io/cfsdg"
+  }
 }

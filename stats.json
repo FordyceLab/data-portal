@@ -1,11 +1,11 @@
 {
-  "updated": "2026-09-14",
-  "total": 4218069,
+  "updated": "2026-10-22",
+  "total": 4218903,
   "total_label": "4.2M+",
-  "rows_in_master_csv": 23765,
-  "studies": 13,
-  "protein_systems": 17,
-  "technologies": 6,
+  "rows_in_master_csv": 24599,
+  "studies": 14,
+  "protein_systems": 19,
+  "technologies": 7,
   "by_type": [
     {
       "plain": "Kd",
@@ -16,7 +16,7 @@
     {
       "plain": "DDG",
       "label": "Relative binding energy (&Delta;&Delta;<i>G</i>)",
-      "count": 2101756,
+      "count": 2101772,
       "color": "#7c3aed"
     },
     {
@@ -76,7 +76,7 @@
     {
       "plain": "DG_native",
       "label": "Folding stability (&Delta;<i>G</i><sub>native</sub>)",
-      "count": 88,
+      "count": 314,
       "color": "#a16207"
     },
     {
@@ -84,6 +84,78 @@
       "label": "Unfolding rate (<i>k</i><sub>unfold</sub>)",
       "count": 30,
       "color": "#be185d"
+    },
+    {
+      "plain": "bond_lifetime",
+      "label": "bond_lifetime",
+      "count": 8,
+      "color": "#0ea5e9"
+    },
+    {
+      "plain": "bond_lifetime_pbcorr",
+      "label": "bond_lifetime_pbcorr",
+      "count": 8,
+      "color": "#84cc16"
+    },
+    {
+      "plain": "distance_to_TS",
+      "label": "distance_to_TS",
+      "count": 8,
+      "color": "#f43f5e"
+    },
+    {
+      "plain": "fraction_bound",
+      "label": "fraction_bound",
+      "count": 16,
+      "color": "#6366f1"
+    },
+    {
+      "plain": "rupture_force",
+      "label": "rupture_force",
+      "count": 228,
+      "color": "#14b8a6"
+    },
+    {
+      "plain": "rupture_force_apo",
+      "label": "rupture_force_apo",
+      "count": 16,
+      "color": "#d946ef"
+    },
+    {
+      "plain": "rupture_force_bound",
+      "label": "rupture_force_bound",
+      "count": 16,
+      "color": "#0ea5e9"
+    },
+    {
+      "plain": "rupture_force_unbound",
+      "label": "rupture_force_unbound",
+      "count": 16,
+      "color": "#84cc16"
+    },
+    {
+      "plain": "rupture_time",
+      "label": "rupture_time",
+      "count": 228,
+      "color": "#f43f5e"
+    },
+    {
+      "plain": "rupture_time_apo",
+      "label": "rupture_time_apo",
+      "count": 16,
+      "color": "#6366f1"
+    },
+    {
+      "plain": "rupture_time_bound",
+      "label": "rupture_time_bound",
+      "count": 16,
+      "color": "#14b8a6"
+    },
+    {
+      "plain": "rupture_time_unbound",
+      "label": "rupture_time_unbound",
+      "count": 16,
+      "color": "#d946ef"
     }
   ],
   "by_technology": [
@@ -134,9 +206,26 @@
       "proteins": 3,
       "papers": 2,
       "types": "<i>K</i><sub>d</sub>, <i>k</i><sub>off</sub>, <i>k</i><sub>on</sub>, &Delta;&Delta;<i>G</i>"
+    },
+    {
+      "name": "sequence-multiplexed force spectroscopy",
+      "desc": "",
+      "count": 834,
+      "proteins": 2,
+      "papers": 1,
+      "types": "rupture_time, rupture_force, &Delta;<i>G</i><sub>native</sub>, bond_lifetime, bond_lifetime_pbcorr, distance_to_TS, fraction_bound, rupture_time_unbound, rupture_force_unbound, rupture_time_bound, rupture_force_bound, &Delta;&Delta;<i>G</i>, rupture_time_apo, rupture_force_apo"
     }
   ],
   "papers": [
+    {
+      "p": "DeJong2026_bioRxiv",
+      "year": 2026,
+      "title": "DeJong et al.",
+      "journal": "bioRxiv",
+      "badge": "834 rupture force/time, ΔG & binding measurements",
+      "desc": "Single-molecule rupture force, rupture time, bond lifetime, Bell-model and hybridization free energies for sequence-multiplexed DNA duplex libraries, plus EcoRI binding occupancy and stabilization free energies for mismatched EcoRI sites, from microfluidic force spectroscopy",
+      "count": 834
+    },
     {
       "p": "Lee2026_bioRxiv_SHP2",
       "year": 2026,
@@ -271,6 +360,7 @@
   "study_keys": [
     "Aditham2021_CellSystems",
     "Atsavapranee2025_bioRxiv",
+    "DeJong2026_bioRxiv",
     "DelRosso2024_bioRxiv",
     "Hastings2024_bioRxiv",
     "Hein2021_ACSMeasSci",
@@ -288,6 +378,8 @@
     "BRD7",
     "Calcineurin (CNA1/CNB)",
     "Cbf1",
+    "DNA duplex",
+    "EcoRI",
     "MAX",
     "P300",
     "P300 KIX",
