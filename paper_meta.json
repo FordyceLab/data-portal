@@ -97,5 +97,13 @@
     "badge": "834 rupture force/time, ΔG & binding measurements",
     "desc": "Single-molecule rupture force, rupture time, bond lifetime, Bell-model and hybridization free energies for sequence-multiplexed DNA duplex libraries, plus EcoRI binding occupancy and stabilization free energies for mismatched EcoRI sites, from microfluidic force spectroscopy",
     "doi": "10.17605/osf.io/cfsdg"
+  },
+  "SomolinosCedeno2026_OSF": {
+    "title": "Cedeno et al.",
+    "year": 2026,
+    "journal": "OSF Preprints",
+    "badge": "0 rows (no extractable data)",
+    "desc": "No per-variant quantitative protein measurements could be extracted; deposited data available locally is a single raw microscopy image stack, not a summary table",
+    "doi": ""
   }
 }
