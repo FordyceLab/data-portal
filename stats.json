@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-02",
-  "total": 4219026,
+  "updated": "2026-12-03",
+  "total": 4218996,
   "total_label": "4.2M+",
-  "rows_in_master_csv": 24722,
+  "rows_in_master_csv": 24692,
   "studies": 14,
   "protein_systems": 19,
   "technologies": 7,
@@ -10,7 +10,7 @@
     {
       "plain": "Kd",
       "label": "Dissociation constant (<i>K</i><sub>d</sub>)",
-      "count": 2103325,
+      "count": 2103295,
       "color": "#2563eb"
     },
     {
@@ -170,7 +170,7 @@
     {
       "name": "STAMMP / STAMMPPING",
       "desc": "Simultaneous Transcription factor Affinity Measurements via Microfluidic Protein arrays &mdash; high-throughput TF-DNA binding",
-      "count": 9825,
+      "count": 9795,
       "proteins": 10,
       "papers": 4,
       "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, <i>k</i><sub>off</sub>"
@@ -231,9 +231,9 @@
       "year": 2026,
       "title": "DelRosso &amp; Suzuki et al.",
       "journal": "Nature Chemical Biology",
-      "badge": "1,785 <i>K</i><sub>d</sub>",
+      "badge": "1,755 <i>K</i><sub>d</sub>",
       "desc": "Transcriptional effector domain binding via STAMMPPING",
-      "count": 1785
+      "count": 1755
     },
     {
       "p": "Lee2026_bioRxiv_SHP2",
