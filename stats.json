@@ -1,8 +1,8 @@
 {
-  "updated": "2026-10-22",
-  "total": 4218903,
+  "updated": "2026-12-02",
+  "total": 4219026,
   "total_label": "4.2M+",
-  "rows_in_master_csv": 24599,
+  "rows_in_master_csv": 24722,
   "studies": 14,
   "protein_systems": 19,
   "technologies": 7,
@@ -10,7 +10,7 @@
     {
       "plain": "Kd",
       "label": "Dissociation constant (<i>K</i><sub>d</sub>)",
-      "count": 2103202,
+      "count": 2103325,
       "color": "#2563eb"
     },
     {
@@ -170,7 +170,7 @@
     {
       "name": "STAMMP / STAMMPPING",
       "desc": "Simultaneous Transcription factor Affinity Measurements via Microfluidic Protein arrays &mdash; high-throughput TF-DNA binding",
-      "count": 9702,
+      "count": 9825,
       "proteins": 10,
       "papers": 4,
       "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, <i>k</i><sub>off</sub>"
@@ -227,6 +227,15 @@
       "count": 834
     },
     {
+      "p": "DelRosso2026_NatChemBiol",
+      "year": 2026,
+      "title": "DelRosso &amp; Suzuki et al.",
+      "journal": "Nature Chemical Biology",
+      "badge": "1,785 <i>K</i><sub>d</sub>",
+      "desc": "Transcriptional effector domain binding via STAMMPPING",
+      "count": 1785
+    },
+    {
       "p": "Lee2026_bioRxiv_SHP2",
       "year": 2026,
       "title": "Lee et al.",
@@ -252,15 +261,6 @@
       "badge": "123 kinetics",
       "desc": "DA-MEK: PafA enzyme kinetics across platforms",
       "count": 123
-    },
-    {
-      "p": "DelRosso2024_bioRxiv",
-      "year": 2024,
-      "title": "DelRosso &amp; Suzuki et al.",
-      "journal": "bioRxiv",
-      "badge": "1,685 <i>K</i><sub>d</sub>",
-      "desc": "Transcriptional effector domain binding via STAMMPPING",
-      "count": 1662
     },
     {
       "p": "Hastings2024_bioRxiv",
@@ -361,7 +361,7 @@
     "Aditham2021_CellSystems",
     "Atsavapranee2025_bioRxiv",
     "DeJong2026_bioRxiv",
-    "DelRosso2024_bioRxiv",
+    "DelRosso2026_NatChemBiol",
     "Hastings2024_bioRxiv",
     "Hein2021_ACSMeasSci",
     "Hein2023_MolSysBio",

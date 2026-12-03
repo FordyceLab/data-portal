@@ -27,12 +27,13 @@
     "badge": "3,480 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>",
     "desc": "MAX-DNA binding: <i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, and <i>k</i><sub>off</sub> for 1,700+ variants"
   },
-  "DelRosso2024_bioRxiv": {
+  "DelRosso2026_NatChemBiol": {
     "title": "DelRosso &amp; Suzuki et al.",
-    "year": 2024,
-    "journal": "bioRxiv",
-    "badge": "1,685 <i>K</i><sub>d</sub>",
-    "desc": "Transcriptional effector domain binding via STAMMPPING"
+    "year": 2026,
+    "journal": "Nature Chemical Biology",
+    "badge": "1,785 <i>K</i><sub>d</sub>",
+    "desc": "Transcriptional effector domain binding via STAMMPPING",
+    "doi": "10.1038/s41589-026-02354-3"
   },
   "Markin2023_PNAS": {
     "title": "Markin et al.",
