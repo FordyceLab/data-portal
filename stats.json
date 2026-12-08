@@ -1,8 +1,8 @@
 {
   "updated": "2026-12-07",
-  "total": 4218996,
+  "total": 4219565,
   "total_label": "4.2M+",
-  "rows_in_master_csv": 24692,
+  "rows_in_master_csv": 25261,
   "studies": 14,
   "protein_systems": 19,
   "technologies": 7,
@@ -10,13 +10,13 @@
     {
       "plain": "Kd",
       "label": "Dissociation constant (<i>K</i><sub>d</sub>)",
-      "count": 2103295,
+      "count": 2103469,
       "color": "#2563eb"
     },
     {
       "plain": "DDG",
       "label": "Relative binding energy (&Delta;&Delta;<i>G</i>)",
-      "count": 2101772,
+      "count": 2101558,
       "color": "#7c3aed"
     },
     {
@@ -58,7 +58,7 @@
     {
       "plain": "koff/kon",
       "label": "Kinetic rates (<i>k</i><sub>off</sub>, <i>k</i><sub>on</sub>)",
-      "count": 411,
+      "count": 1020,
       "color": "#ea580c"
     },
     {
@@ -122,10 +122,10 @@
     {
       "name": "STAMMP / STAMMPPING",
       "desc": "Simultaneous Transcription factor Affinity Measurements via Microfluidic Protein arrays &mdash; high-throughput TF-DNA binding",
-      "count": 9795,
+      "count": 10364,
       "proteins": 10,
       "papers": 4,
-      "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, <i>k</i><sub>off</sub>"
+      "types": "<i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, <i>k</i><sub>off</sub>, <i>k</i><sub>on</sub>"
     },
     {
       "name": "MRBLE-pep",
@@ -210,6 +210,16 @@
       "doi": "10.64898/2026.03.30.715055"
     },
     {
+      "p": "Hastings2025_NatComm",
+      "year": 2025,
+      "title": "Hastings*, Aditham* et al.",
+      "journal": "Nature Communications",
+      "badge": "4,049 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>/<i>k</i><sub>on</sub>",
+      "desc": "MAX-DNA binding: <i>K</i><sub>d</sub> and &Delta;&Delta;<i>G</i> for 236 MAX variants across 6 E-box motifs; <i>k</i><sub>off</sub> and inferred <i>k</i><sub>on</sub> for MAX and Pho4 variants (k-STAMMP)",
+      "count": 4049,
+      "doi": "10.1038/s41467-024-55672-2"
+    },
+    {
       "p": "Lee2025_AnalChem",
       "year": 2025,
       "title": "Lee et al.",
@@ -218,16 +228,6 @@
       "desc": "DA-MEK: PafA enzyme kinetics across platforms",
       "count": 123,
       "doi": "10.1021/acs.analchem.5c00333"
-    },
-    {
-      "p": "Hastings2024_bioRxiv",
-      "year": 2024,
-      "title": "Hastings et al.",
-      "journal": "bioRxiv",
-      "badge": "3,480 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>",
-      "desc": "MAX-DNA binding: <i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, and <i>k</i><sub>off</sub> for 1,700+ variants",
-      "count": 3480,
-      "doi": "10.1101/2023.11.13.566946"
     },
     {
       "p": "Hein2023_MolSysBio",
@@ -328,7 +328,7 @@
     "Atsavapranee2026_CellSystems",
     "DeJong2026_bioRxiv",
     "DelRosso2026_NatChemBiol",
-    "Hastings2024_bioRxiv",
+    "Hastings2025_NatComm",
     "Hein2021_ACSMeasSci",
     "Hein2023_MolSysBio",
     "Horton2023_Science",

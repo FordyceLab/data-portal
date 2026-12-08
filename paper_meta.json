@@ -23,13 +23,13 @@
     "desc": "DA-MEK: PafA enzyme kinetics across platforms",
     "doi": "10.1021/acs.analchem.5c00333"
   },
-  "Hastings2024_bioRxiv": {
-    "title": "Hastings et al.",
-    "year": 2024,
-    "journal": "bioRxiv",
-    "badge": "3,480 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>",
-    "desc": "MAX-DNA binding: <i>K</i><sub>d</sub>, &Delta;&Delta;<i>G</i>, and <i>k</i><sub>off</sub> for 1,700+ variants",
-    "doi": "10.1101/2023.11.13.566946"
+  "Hastings2025_NatComm": {
+    "title": "Hastings*, Aditham* et al.",
+    "year": 2025,
+    "journal": "Nature Communications",
+    "badge": "4,049 <i>K</i><sub>d</sub>/&Delta;&Delta;<i>G</i>/<i>k</i><sub>off</sub>/<i>k</i><sub>on</sub>",
+    "desc": "MAX-DNA binding: <i>K</i><sub>d</sub> and &Delta;&Delta;<i>G</i> for 236 MAX variants across 6 E-box motifs; <i>k</i><sub>off</sub> and inferred <i>k</i><sub>on</sub> for MAX and Pho4 variants (k-STAMMP)",
+    "doi": "10.1038/s41467-024-55672-2"
   },
   "DelRosso2026_NatChemBiol": {
     "title": "DelRosso &amp; Suzuki et al.",
